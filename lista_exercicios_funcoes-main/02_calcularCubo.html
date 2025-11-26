@@ -1,0 +1,26 @@
+<script>
+    /*
+    PROBLEMA: CALCULAR CUBO DE UM NÚMERO
+    Peça para o usuário informar um número inteiro.
+    Desenvolva um programa que contenha uma função que calcule o cubo desse número. Apresente o resultado para o usuário.
+    */
+
+    //ENTRADA
+function calcularCubo() {
+    let numero = prompt("Digite um numero inteiro")
+    if (numero === null || numero.trim() === "" || isNaN(numero)) {
+        alert("insira um numero valido")
+        return
+    }
+    numero = parseInt(numero)
+    let cubo = Math.pow(numero, 3)
+    alert(`O cubo de ${numero} é ${cubo}`)
+}
+calcularCubo()
+
+    //PROCESSAMENTO
+
+
+    //SAÍDA
+
+</script>

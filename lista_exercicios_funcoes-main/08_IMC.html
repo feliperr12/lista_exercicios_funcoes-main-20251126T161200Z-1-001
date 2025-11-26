@@ -1,0 +1,27 @@
+<script>
+    /*
+    PROBLEMA: CÁLCULO DO IMC
+    Desenvolva um programa que contenha uma função que calcule o IMC de uma pessoa. A fórmula para o cálculo do IMC é a seguinte:
+    IMC = peso / altura²
+    */
+
+    //ENTRADA
+function calcularIMC() {
+    let peso = prompt("Digite o seu peso em kg")
+    let altura = prompt("Digite a sua altura (em metros)")
+    if (peso === null || altura === null || peso.trim() === "" || altura.trim() === "" || isNaN(peso) || isNaN(altura) || peso <= 0 || altura <= 0) {
+        alert("insira valores validos para peso e altura")
+        return;
+    }
+    peso = parseFloat(peso)
+    altura = parseFloat(altura)
+    let imc = peso / Math.pow(altura, 2)
+    alert(`Seu IMC é ${imc.toFixed(2)}`)
+}
+calcularIMC();
+    //PROCESSAMENTO
+
+
+    //SAÍDA
+
+</script>

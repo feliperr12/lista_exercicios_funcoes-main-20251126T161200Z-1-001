@@ -1,0 +1,30 @@
+<script>
+    /*
+    PROBLEMA: CALCULAR ÁREA E PERÍMETRO DE UM CÍRCULO
+    Desenvovla um programa que contenha uma função que calcule a área e o perímetro de um círculo. A fórmula para o cálculo da área de um círculo é a seguinte:
+    A = π * r²
+    Onde π é uma constante e r é o raio do círculo. A fórmula para o cálculo do perímetro de um círculo é a seguinte:
+    P = 2 * π * r
+    */
+
+    //ENTRADA
+function calcularAreaEPerimetroCirculo() {
+    let raio = prompt("Digite o raio do circulo:")
+    if (raio === null || raio.trim() === "" || isNaN(raio) || raio <= 0) {
+        alert("insira um valor valido e positivo para o raio")
+        return
+    }
+    raio = parseFloat(raio)
+    const pi = Math.PI
+    let area = pi * Math.pow(raio, 2)
+    let perimetro = 2 * pi * raio
+    alert(`Para um carculo de raio ${raio}:\nArea: ${area.toFixed(2)}\nPerimetro: ${perimetro.toFixed(2)}`)
+}
+calcularAreaEPerimetroCirculo()
+
+    //PROCESSAMENTO
+
+
+    //SAÍDA
+
+</script>
